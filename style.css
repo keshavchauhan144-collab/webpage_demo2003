@@ -153,6 +153,51 @@
 /* end of navbar csss */
 /* end of navbar csss */
 /* end of navbar csss */
+         
+      .slide-item{
+        opacity: 0;
+        animation: slideleft 1s ease forwards;
+      }
+
+      @keyframes slideleft {
+        0% {
+            opacity: 0;
+            transform: translateX(-70px);
+        }
+
+         100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+      }
+
+      .item1{
+        animation-delay: 0.2s;
+      }
+
+      .item2{
+        animation-delay: 0.4s;
+      }
+
+      .item3{
+        animation-delay: 0.6s;
+      }
+
+      .item4{
+        animation-delay: 0.8s;
+      }
+
+      .item5{
+        animation-delay: 1.0s;
+      }
+
+      .item6{
+        animation-delay: 1.2s;
+      }
+
+
+
+
         .hello{
             color: #4D8DFF;
             letter-spacing: 3px;
@@ -163,7 +208,18 @@
 
         .container1{
             margin-top: 50px;
+            /* animation: slide 2s ease 1; */
         }
+
+        /* @keyframes slide {
+            0%, 100%{
+                transform: translateX(0px);
+            }
+
+            50%{
+                transform: translatex(-px);
+        }
+    } */
 
         .name{
            font-size: 100px;
@@ -248,7 +304,20 @@
           border-radius: 20px;
           background-color: rgba(128, 128, 128, 0.88);
           transition: transform 0.3s ease-in-out;
+          animation: bounce 1.8s ease infinite;
         }
+
+        
+       @keyframes bounce {
+         0%, 100%{
+          transform: translateY(0);
+         }     
+         
+         50%{
+          transform: translateY(-20px);
+         }
+       }
+
 
         .image_button:hover{
             transform: scale(1.10);
@@ -264,7 +333,7 @@
             color: greenyellow;
         }
 
-        .image_button
+        
 
         .button_heading h1{
             color: white;
@@ -297,7 +366,20 @@
           border-radius: 20px;
           background-color: rgba(128, 128, 128, 0.88);
           transition: transform 0.3s ease-in-out;
+          animation: bounce 1.8s ease infinite;
         }
+
+           
+       @keyframes bounce {
+         0%, 100%{
+          transform: translateY(0);
+         }     
+         
+         50%{
+          transform: translatey(-20px);
+         }
+       }
+
 
         .image_button_two:hover{
             transform: scale(1.10);
@@ -363,6 +445,8 @@
         .maindiv{
              display: flex;
              justify-content: space-around;
+             /* margin-left: 40px; */
+             /* margin-right: 160px; */
              /* background: ; */
            
         }
@@ -493,6 +577,33 @@
         } 
 
 
+        .allboxes.zoom-box{
+            /* opacity: 0; */
+            /* transform: scale(0.5s); */
+            /* animation-name: zoomIn; */
+            /* animation-duration: 1s; */
+            /* animation-timing-function: linear; */
+            /* animation-fill-mode: both; */
+
+            /* animation: zoomIn linear both; */
+            animation: zoomIn 3s ease-in-out;
+            animation-timeline: view();
+            animation-range: entry 0% entry 90%;
+        }
+
+        @keyframes zoomIn{
+            from{
+                opacity: 0;
+                transform: scale(0.5);
+            }
+
+            to{
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+
 
         .allboxes{
             display: grid;
@@ -573,6 +684,58 @@
              border: 1px solid #D62976 ;
               color: #c6447f;
         }
+
+
+        /* My Tech Stack - Top to Bottom */
+
+.tech-heading {
+    animation: slideDown linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-150px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Frontend - Bottom to Top */
+
+.frontend-heading {
+    animation: slideUp linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(150px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* All Cards - Bottom to Top */
+
+.tech-cards {
+    animation: slideUp linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+}
+
+
+
 
         .frontend{
             padding-top: 150px;
@@ -1436,7 +1599,7 @@
         margin-left: 40px;
         margin-top: 50px;
         margin-bottom: 50px;
-        height: 250pxs;
+        height: 250px;
     }
 
             .intro{

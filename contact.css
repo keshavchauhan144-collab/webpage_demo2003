@@ -266,7 +266,11 @@
 
           .instagram i{
             color: black;
-            border-color: transparent;
+            /* border: transparent; */
+        }
+
+        .instagram{
+            border: 2px solid;
         }
 
          .instagram:hover{
@@ -284,6 +288,12 @@
         .linkdin i{
             color: black;
             border-color: transparent;
+            /* overflow: hidden; */
+        }
+
+        .linkdin{
+            border: 2px solid;
+            /* overflow: hidden; */
         }
 
         .linkdin:hover{
@@ -299,6 +309,11 @@
         .facebook i{
             color: black;
             border-radius: 50%;
+        }
+
+        .facebook{
+            border: 2px solid;
+            overflow: hidden;
         }
 
         .facebook:hover i{
