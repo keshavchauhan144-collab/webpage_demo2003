@@ -160,6 +160,24 @@
         }
 
 
+        .nav-item{
+        opacity: 0;
+        animation: navleft 2s ease forwards;
+      }
+
+      @keyframes navleft {
+        0% {
+            opacity: 0;
+            transform: translateX(-70px);
+        }
+
+         100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+      }
+
+
 
        /* Navbar end */
        /* Navbar enf */
@@ -218,6 +236,29 @@
 
 
 
+
+         .slide-item{
+        opacity: 0;
+        animation: slideleft 1s ease forwards;
+      }
+
+      @keyframes slideleft {
+        0% {
+            opacity: 0;
+            transform: translateX(-70px);
+        }
+
+         100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+      }
+
+      .item1{
+        animation-delay: 0.2s;
+      }
+
+     
        
 
         .hero_section{
@@ -325,6 +366,29 @@
          font-size: 18px;
          gap: 5px;
         }
+
+
+
+          .slide-item2{
+        opacity: 0;
+        animation: slideright 1s ease forwards;
+      }
+
+      @keyframes slideright {
+        0% {
+            opacity: 0;
+            transform: translateX(70px);
+        }
+
+         100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+      }
+
+      .item1-p-1{
+        animation-delay: 0.2s;
+      }
 
 
         .hey_button{
