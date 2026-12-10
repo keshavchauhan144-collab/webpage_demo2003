@@ -48,7 +48,7 @@
             font-family: Arial, Helvetica, sans-serif;
         }
 
-        .navbar ul{
+        .navbar ul .nav-item{
              display: flex;             
         }
 
@@ -90,7 +90,7 @@
         }
 
     
-        .navbar ul{
+        .navbar  .nav-item{
             gap: 30px;
         }
 
@@ -168,6 +168,146 @@
             transform: translateX(0);
         }
       }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      /* Mobile Menu */
+
+.phone_links {
+    display: none;
+    list-style: none;
+    background-color : #000000;
+    z-index:1;
+    
+    position: absolute;
+    /* position: relative; */
+
+    right: 0;
+    top: 0;
+    width: 30%;
+    /* height: calc(100vh - 80px); */
+    height: 100vh;
+    flex-direction: column;
+    padding-left:50px;
+    /* align-items: center; */
+    gap: 30px;
+    /* padding: 20px 0; */
+    /* margin: 0; */
+    box-sizing: border-box;
+}
+
+.menu{
+ font-weight: bolder; 
+ margin-top:40px;
+
+}
+
+.phone_links li {
+    list-style: none;
+}
+
+.phone_links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* JavaScript Active Class */
+
+.phone_links.active {
+    display: flex;
+    
+}
+
+
+@media (max-width: 768px) {
+
+    .phone_links{
+        width: 50%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+}
+
+
+
+
+.
+
+
+      /* for phone  */
+
+       /* .phone_bar{
+        height: 100%;
+        background-color: #0A66C2;
+      }
+       
+         .phone_links{
+            gap: 30px;
+            height: 100vh;
+            background-color: #0A66C2;
+            position: absolute;
+            width: 30%;
+            right: 100%;
+            top: 0;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            list-style: none;
+            color: white;
+            transition: all 0.5s ease-in-out; 
+          } 
+
+          .phone_links .active{
+            right: 0;
+         }
+   
+
+
+
+         nav{
+            position: relative;
+         }
+
+          nav:hover .phone_links{
+            right:0;
+         }
+
+         .phone_links a{
+            text-decoration: none;
+            color: white;
+         }
+
+
+          @media only screen and (min-width:800px) {
+                 .phone_links{
+                    display: none;
+                 }
+          }  */
+
+
+         
+
 /* end of navbar csss */
 /* end of navbar csss */
 /* end of navbar csss */
@@ -307,6 +447,11 @@
             color: rgba(255, 255, 255, 0.62);
             font-family: Arial, Helvetica, sans-serif;
         }
+
+
+       /* Responsive - Left se aayega */
+
+  
 
         .image_button{
             position: relative;
@@ -1509,7 +1654,7 @@
                 width: 100%;
             }
 
-            .navbar ul{
+            .navbar .sectionbar{
                 display: none;
             }
 

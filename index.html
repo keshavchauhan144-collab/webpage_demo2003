@@ -13,8 +13,21 @@
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 </head>
 <body>
-    <nav class="navbar">
+    
+    <nav class="navbar ">
         <div><h1 class="heading1"><img src="Adobe Express - file.png" alt=""></h1></div>
+        <!-- <div class="phone_bar"> -->
+        <ul class="phone_links" id="phone_links">
+            <h1 class="menu">Menu</h1>
+       <li><a href="index.html">Home</a></li>
+       <li><a href="About.html">About</a></li>
+       <li><a href="project.html">Projects</a></li>
+       <li><a href="contact.html">Contact</a></li>
+       <!-- <a href="contact.html"><button class="button1">Hire Me</button></a>  -->
+    </ul>
+        <!-- </div> -->
+
+       
        <ul class="sectionbar nav-item">
        <li><a href="index.html">Home</a></li>
        <li><a href="About.html">About</a></li>
@@ -22,9 +35,12 @@
        <li><a href="contact.html">Contact</a></li>
        <a href="contact.html"><button class="button1">Hire Me</button></a>
        </ul>
-      <div class="bar">
+      <div class="bar" >
         <i class="fa-solid fa-bars"></i>
       </div>
+
+
+      
     </nav>
 
 
@@ -50,7 +66,7 @@
         <div class="image"><img src="keshav9.png" alt="">
              <button class="image_button">
             <div><i class="fa-solid fa-mobile-screen"></i></div>
-            <div class="button_heading"><h1>Responsive</h1>
+            <div class="button_heading "><h1>Responsive</h1>
             <p>Mobile First</p></div> 
              </button>
 
@@ -200,6 +216,17 @@
                 <h5>Keshavchauhan144@gmail.com</h5>
             </div>
         </footer>
+
+
+        <script>
+    
+        let bar = document.querySelector(".bar");
+let phoneLinks = document.querySelector(".phone_links");
+
+bar.addEventListener("click", function() {
+    phoneLinks.classList.toggle("active");
+});
+    </script>
         
 </body>
 </html>
