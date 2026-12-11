@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,18 +15,29 @@
 </head>
 <body>
     
-    <nav class="navbar ">
+    <nav class="navbar">
         <div><h1 class="heading1"><img src="Adobe Express - file.png" alt=""></h1></div>
         <!-- <div class="phone_bar"> -->
         <ul class="phone_links" id="phone_links">
+            <div class="menu_cross">
             <h1 class="menu">Menu</h1>
+            <button class="cross" id="cross"><i class="fa-solid fa-xmark"></i></button>
+            </div>
        <li><a href="index.html">Home</a></li>
        <li><a href="About.html">About</a></li>
        <li><a href="project.html">Projects</a></li>
        <li><a href="contact.html">Contact</a></li>
-       <!-- <a href="contact.html"><button class="button1">Hire Me</button></a>  -->
+       <!-- <a href="contact.html"><button class="button1 menu_btn">Hire Me</button></a>  -->
+        
+             <div class=" menu_icons">
+                <div class="menu_line"></div>
+                <h1 class="menu_connect">Connect with me</h1>
+            
+        <button class="insta"><a href="https://www.instagram.com/code_withkc?igsi=cW50a3p5czA5bjA3"><i class="fa-brands fa-instagram"> </i></a></button>
+
+        <button class="youtube"><a href="https://www.youtube.com/@code_withkc"><i class="fa-brands fa-youtube"></i></a></button>
+        <button class="linkdin"><a href="https://www.linkedin.com/in/keshav-chauhan-41b13830b?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin-in"></i></a></button></div>
     </ul>
-        <!-- </div> -->
 
        
        <ul class="sectionbar nav-item">
@@ -226,6 +238,21 @@ let phoneLinks = document.querySelector(".phone_links");
 bar.addEventListener("click", function() {
     phoneLinks.classList.toggle("active");
 });
+
+
+
+let cross = document.getElementById("cross");
+let phone_links = document.getElementById("phone_links");
+let Bar = document.querySelector(".bar");
+
+cross.addEventListener("click", function(){
+    phone_links.style.display = "none";
+});
+
+Bar.addEventListener("click", function(){
+    phoneLinks.style.display = "block";
+}
+);
     </script>
         
 </body>
