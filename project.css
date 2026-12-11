@@ -179,6 +179,295 @@
 
 
 
+
+        /* Mobile Menu */
+
+
+      .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 100px;
+      }
+
+      .cross i{
+        font-size: 30px;
+        color: white;
+      }
+
+      .cross{
+        margin-top: 30px;
+        width: 50px;
+        height: 50px;
+        background-color: #000000;
+        /* color: white; */
+        border: 2px solid black;
+      }
+
+      
+.phone_links {
+    display: none;
+    list-style: none;
+    background-color : #000000;
+    /* z-index:9999; */
+    
+    position: absolute;
+    /* position: relative; */
+
+    right: 0;
+    top: 0;
+    width: 30%;
+    /* height: calc(100vh - 80px); */
+    height: 100vh;
+    flex-direction: column;
+    padding-left:50px;
+    /* align-items: center; */
+    gap: 30px;
+    /* padding: 20px 0; */
+    /* margin: 0; */
+    box-sizing: border-box;
+}
+
+.menu{
+ font-weight: bolder; 
+ margin-top:40px;
+
+}
+
+/* .phone_links li {
+    list-style: none;
+} */
+
+.phone_links li{
+    margin-top: 25px;
+   
+}
+
+/* .menu_btn{
+    margin-top: 20px;
+    margin-right: 100px;
+} */
+
+.phone_links li a {
+    color: white;
+    /* color: #4D8DFF; */
+         /* position: relative; */
+         /* transition: 0.2s linear; */
+    /* color: white; */
+    text-decoration: none;
+}
+
+/* JavaScript Active Class */
+
+.phone_links.active {
+    display: flex;
+}
+
+.menu_icons {
+    margin-top: 150px;
+   margin-left: -10px;
+}
+
+.menu_connect{
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: grey;
+}
+
+.menu_line{
+    border: 1px solid gray;
+    width: 80%;
+    /* height: 2px; */
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+
+    .phone_links{
+        width: 50%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+     .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+
+    .phone_links{
+        width: 60%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+     .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 30px;
+      }
+
+      .menu_icons {
+    font-size: 40px;
+     padding-bottom: -40px;
+}
+
+}
+
+
+
+
+@media (max-width: 800px) {
+
+     .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+
+    .phone_links{
+        width: 60%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+     .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 250px;
+      }
+
+      .menu_icons {
+    font-size: 40px;
+     padding-bottom: -40px;
+}
+
+}
+
+
+
+
+
+@media (max-width : 400px){
+
+    .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 30px;
+      }
+
+      .cross i{
+        font-size: 30px;
+        color: white;
+      }
+
+      .cross{
+        margin-top: 30px;
+        width: 50px;
+        height: 50px;
+        background-color: #000000;
+        /* color: white; */
+        border: 2px solid black;
+      }
+
+      .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+    .phone_links{
+        width:80%;
+    }
+
+     .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+}
+
+
+
+
        /* Navbar end */
        /* Navbar enf */
 

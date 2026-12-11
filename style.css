@@ -302,6 +302,171 @@
 
 }
 
+@media (max-width: 500px) {
+
+     .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+
+    .phone_links{
+        width: 60%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+     .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 30px;
+      }
+
+      .menu_icons {
+    font-size: 40px;
+     padding-bottom: -40px;
+}
+
+}
+
+
+
+
+@media (max-width: 800px) {
+
+     .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+
+    .phone_links{
+        width: 60%;
+    }
+
+    /* Desktop menu hide */
+    .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+     .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 250px;
+      }
+
+      .menu_icons {
+    font-size: 40px;
+     padding-bottom: -40px;
+}
+
+}
+
+
+
+
+
+@media (max-width : 400px){
+
+    .menu_cross{
+        display: flex;
+        /* justify-content:space-around; */
+        gap: 30px;
+      }
+
+      .cross i{
+        font-size: 30px;
+        color: white;
+      }
+
+      .cross{
+        margin-top: 30px;
+        width: 50px;
+        height: 50px;
+        background-color: #000000;
+        /* color: white; */
+        border: 2px solid black;
+      }
+
+      .menu_line{
+        /* margin-top: 80px; */
+        position: relative;
+        top: 100px;
+      }
+
+      .menu_connect{
+        /* margin-top: 30px; */
+       position: relative;
+       top: 110px;
+       /* right: 10px; */
+      }
+
+      
+      .menu_icons {
+    font-size: 10px;
+     margin-top: 130px;
+     margin-right: 20px;
+}
+
+    .phone_links{
+        width:80%;
+    }
+
+     .sectionbar {
+        display: none;
+    }
+
+    /* Bars icon show */
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+}
 
 
 
