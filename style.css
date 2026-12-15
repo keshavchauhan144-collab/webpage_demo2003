@@ -280,16 +280,18 @@
 .menu_icons {
     position: relative;
     /* bottom: 100px; */
-    margin-bottom: 0%;
+   
     display: flex;
-    margin-right: 20px;
+    margin-right:-20px;
+    margin-top: 10px;
 }
 
 .menu_connect{
     /* position: relative; */
-    margin-bottom: 0%;
+   
     display: flex;
     font-size: 18px;
+    margin-top: 10px;
 }
 
 .menu_line{
@@ -297,7 +299,7 @@
     width: 80%;
     /* height: 2px; */
     position: relative;
-    margin-top:90%;
+    margin-top:300px;
 
 }
 
