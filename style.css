@@ -299,6 +299,8 @@
 
 }
 
+
+
       
 
 @media (max-width: 500px) {
@@ -325,7 +327,8 @@
 
 
     .phone_links{
-        width: 60%;
+        width: 80%;
+
     }
 
     /* Desktop menu hide */
