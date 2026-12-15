@@ -6,6 +6,7 @@
     height: 100%;
     border: none;
     z-index: 999999;
+   
 }
 
 
@@ -194,6 +195,7 @@
 
 
       /* Mobile Menu */
+/* Mobile Menu */
 
 
       .menu_cross{
@@ -242,7 +244,7 @@
 
 .menu{
  font-weight: bolder; 
- margin-top:40px;
+ margin-top:   auto;
 
 }
 
@@ -276,41 +278,28 @@
 }
 
 .menu_icons {
-    margin-top: 150px;
-   margin-left: -10px;
+    position: relative;
+    /* bottom: 100px; */
+    margin-bottom: 0%;
+    display: flex;
 }
 
 .menu_connect{
-    margin-bottom: 20px;
-    font-size: 18px;
-    color: grey;
+    /* position: relative; */
+    margin-bottom: 0%;
+    display: flex;
 }
 
 .menu_line{
     border: 1px solid gray;
     width: 80%;
     /* height: 2px; */
-    margin-bottom: 20px;
-}
-
-@media (max-width: 768px) {
-
-    .phone_links{
-        width: 50%;
-    }
-
-    /* Desktop menu hide */
-    .sectionbar {
-        display: none;
-    }
-
-    /* Bars icon show */
-    .bar {
-        display: block;
-        cursor: pointer;
-    }
+    position: relative;
+    margin-top:100%;
 
 }
+
+      
 
 @media (max-width: 500px) {
 

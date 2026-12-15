@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <script src="index.js"></script>
+   
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +16,8 @@
 <body>
 
     <iframe src="preload.html" frameborder="0" id="preloader"></iframe>
+
+
     
     <nav class="navbar">
         <div><h1 class="heading1"><img src="Adobe Express - file.png" alt=""></h1></div>
@@ -231,31 +233,55 @@
             </div>
         </footer>
 
+<script>
+    // ============================
+// PRELOADER
+// ============================
 
-        <script>
-    
-        let bar = document.querySelector(".bar");
-let phoneLinks = document.querySelector(".phone_links");
+// PRELOADER - Show only once per browser tab session
+const preloader = document.getElementById("preloader");
 
-bar.addEventListener("click", function() {
-    phoneLinks.classList.toggle("active");
-});
+if (sessionStorage.getItem("preloaderShown")) {
+    if (preloader) {
+        preloader.remove();
+    }
+} else {
+    sessionStorage.setItem("preloaderShown", "true");
 
-
-
-let cross = document.getElementById("cross");
-let phone_links = document.getElementById("phone_links");
-let Bar = document.querySelector(".bar");
-
-cross.addEventListener("click", function(){
-    phone_links.style.display = "none";
-});
-
-Bar.addEventListener("click", function(){
-    phoneLinks.style.display = "block";
+    setTimeout(function () {
+        if (preloader) {
+            preloader.remove();
+        }
+    }, 5000);
 }
-);
-    </script>
-        
+
+// ============================
+// MOBILE MENU
+// ============================
+
+const bar = document.querySelector(".bar");
+const phoneLinks = document.querySelector(".phone_links");
+const cross = document.getElementById("cross");
+
+if (bar && phoneLinks) {
+
+    bar.addEventListener("click", function () {
+        phoneLinks.classList.toggle("active");
+        phoneLinks.style.display = "block";
+    });
+
+}
+
+if (cross && phoneLinks) {
+
+    cross.addEventListener("click", function () {
+        phoneLinks.classList.remove("active");
+        phoneLinks.style.display = "none";
+    });
+
+}
+</script>
+
+       
 </body>
 </html>
