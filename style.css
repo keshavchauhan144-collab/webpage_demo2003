@@ -282,12 +282,14 @@
     /* bottom: 100px; */
     margin-bottom: 0%;
     display: flex;
+    margin-right: 20px;
 }
 
 .menu_connect{
     /* position: relative; */
     margin-bottom: 0%;
     display: flex;
+    font-size: 18px;
 }
 
 .menu_line{
@@ -295,7 +297,7 @@
     width: 80%;
     /* height: 2px; */
     position: relative;
-    margin-top:100%;
+    margin-top:90%;
 
 }
 
