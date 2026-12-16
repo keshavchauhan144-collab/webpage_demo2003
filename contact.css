@@ -255,11 +255,10 @@
 
           /* Mobile Menu */
 
-
       .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 100px;
+        /* gap: 30px; */
       }
 
       .cross i{
@@ -268,7 +267,7 @@
       }
 
       .cross{
-        margin-top: 30px;
+        /* margin-top: 30px; */
         width: 50px;
         height: 50px;
         background-color: #000000;
@@ -302,7 +301,7 @@
 
 .menu{
  font-weight: bolder; 
- margin-top:40px;
+ margin-top:   auto;
 
 }
 
@@ -336,6 +335,128 @@
 }
 
 .menu_icons {
+    position: relative;
+    /* bottom: 100px; */
+   
+    display: flex;
+    margin-right:-20px;
+    margin-top: 10px;
+}
+
+.menu_connect{
+    /* position: relative; */
+   
+    display: flex;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.menu_line{
+    border: 1px solid gray;
+    width: 80%;
+    /* height: 2px; */
+    position: relative;
+    /* margin-top:100px; */
+
+}
+
+ .insta{
+            border: 2px solid rgba(15, 14, 14, 0.647);
+
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .insta i{
+            font-size: 18px;
+        }
+
+
+        .insta a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .insta:hover{
+            color: #D62976;
+            background-color:#D62976;
+            border-color: #D62976;
+        }
+
+        .insta:hover a{
+            color: white;
+        }
+
+        
+ .youtube{
+            border: 2px solid rgba(255, 255, 255, 0.647);
+
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .youtube i{
+            font-size: 18px;
+        }
+
+
+        .youtube a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .youtube:hover{
+            color: #D62976;
+            background-color:red;
+            border-color: red;
+        }
+
+        .youtube:hover a{
+            color: white;
+        }
+
+
+
+        
+ .linkdin{
+            border: 2px solid rgba(255, 255, 255, 0.647);
+
+            border-radius: 50%;
+            padding: 8px;
+        }
+
+        .linkdin i{
+            font-size: 18px;
+        }
+
+
+        .linkdin a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .linkdin:hover{
+            color: #D62976;
+            background-color:#D62976;
+            border-color: #D62976;
+        }
+
+        .linkdin:hover a{
+            color: white;
+        }
+
+
+
+
+      
+/* 
+.menu_icons {
     margin-top: 150px;
    margin-left: -10px;
 }
@@ -351,7 +472,7 @@
     width: 80%;
     /* height: 2px; */
     margin-bottom: 20px;
-}
+} */
 
 @media (max-width: 768px) {
 

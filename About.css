@@ -187,7 +187,7 @@
       .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 100px;
+        /* gap: 100px; */
       }
 
       .cross i{
@@ -281,6 +281,99 @@
     margin-bottom: 20px;
 }
 
+.insta{
+            border: 2px solid rgba(15, 14, 14, 0.647);
+
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .insta i{
+            font-size: 18px;
+        }
+
+
+        .insta a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .insta:hover{
+            color: #D62976;
+            background-color:#D62976;
+            border-color: #D62976;
+        }
+
+        .insta:hover a{
+            color: white;
+        }
+
+        
+ .youtube{
+            border: 2px solid rgba(255, 255, 255, 0.647);
+
+            border-radius: 50%;
+            padding: 5px;
+        }
+
+        .youtube i{
+            font-size: 18px;
+        }
+
+
+        .youtube a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .youtube:hover{
+            color: #D62976;
+            background-color:red;
+            border-color: red;
+        }
+
+        .youtube:hover a{
+            color: white;
+        }
+
+
+
+        
+ .linkdin{
+            border: 2px solid rgba(255, 255, 255, 0.647);
+
+            border-radius: 50%;
+            padding: 8px;
+        }
+
+        .linkdin i{
+            font-size: 18px;
+        }
+
+
+        .linkdin a{
+            color: black;
+            list-style: none;
+            text-decoration: none;
+            border-color: transparent;
+        }
+
+         .linkdin:hover{
+            color: #D62976;
+            background-color:#D62976;
+            border-color: #D62976;
+        }
+
+        .linkdin:hover a{
+            color: white;
+        }
+
+
+
 @media (max-width: 768px) {
 
     .phone_links{
@@ -341,7 +434,7 @@
      .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 30px;
+        /* gap: 30px; */
       }
 
       .menu_icons {
@@ -355,6 +448,11 @@
 
 
 @media (max-width: 800px) {
+
+  .menu_cross{
+    display: contents;
+    gap: 50px;
+  }
 
      .menu_line{
         /* margin-top: 80px; */
@@ -395,7 +493,7 @@
      .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 250px;
+        /* gap: 250px; */
       }
 
       .menu_icons {
@@ -414,7 +512,7 @@
     .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 30px;
+        gap: 50px;
       }
 
       .cross i{

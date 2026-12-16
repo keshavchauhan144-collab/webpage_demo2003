@@ -358,7 +358,7 @@
      .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 30px;
+        gap: 50px;
       }
 
       .menu_icons {
@@ -412,7 +412,7 @@
      .menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        gap: 250px;
+        /* gap: 250px; */
       }
 
       .menu_icons {
