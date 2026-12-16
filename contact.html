@@ -120,7 +120,73 @@
         </div>
     </section>
 
-    <section class="question">
+    
+
+<section class="question">
+
+    <div class="ask">
+        <h1>
+            <i class="fa-solid fa-circle-question"></i>
+            Frequently Asked <span class="ques">Questions</span>
+        </h1>
+        <p>Got questions? We've got answers.</p>
+    </div>
+
+    <div class="select_que">
+
+        <div class="faq_item">
+            <button class="question_bar">
+                <h2>What technologies do you work with?</h2>
+                <i class="fa-solid fa-chevron-down faq_icon"></i>
+            </button>
+            <div class="faq_answer">
+                <p>I work with HTML, CSS, JavaScript and Python. I use these technologies to create modern and responsive websites.</p>
+            </div>
+        </div>
+
+        <div class="faq_item">
+            <button class="question_bar">
+                <h2>Do you build responsive websites?</h2>
+                <i class="fa-solid fa-chevron-down faq_icon"></i>
+            </button>
+            <div class="faq_answer">
+                <p>Yes! I build responsive websites that adapt to different screen sizes, including mobile phones, tablets and laptops.</p>
+            </div>
+        </div>
+
+        <div class="faq_item">
+            <button class="question_bar">
+                <h2>Can I hire you for a website project?</h2>
+                <i class="fa-solid fa-chevron-down faq_icon"></i>
+            </button>
+            <div class="faq_answer">
+                <p>Yes! You can contact me for website projects, and we can discuss your ideas and requirements.</p>
+            </div>
+        </div>
+
+        <div class="faq_item">
+            <button class="question_bar">
+                <h2>Can you customize a website according to my requirements?</h2>
+                <i class="fa-solid fa-chevron-down faq_icon"></i>
+            </button>
+            <div class="faq_answer">
+                <p>Yes! I can customize website layouts, colors, sections and designs according to your project requirements.</p>
+            </div>
+        </div>
+
+        <div class="faq_item">
+            <button class="question_bar">
+                <h2>How long does it take to build a website?</h2>
+                <i class="fa-solid fa-chevron-down faq_icon"></i>
+            </button>
+            <div class="faq_answer">
+                <p>It depends on the design and features. A simple website may take a few days, while a larger project can take longer.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- <section class="question">
         <div class="ask">
             <h1><i class="fa-solid fa-circle-question"></i> Frequently Asked <span class="ques">Questions</span></h1>
             <p>Got questions? We've got answers.</p>
@@ -138,8 +204,8 @@
             </div>
             <div class="question_bar"><h2>Can you customize a website according to my reqirements ?</h2></div>
             <div class="question_bar"><h2>How long does it take to build website ?</h2></div>
-        </div>
-    </section>
+        </div> -->
+    <!-- </section> -->
 
     <footer class="footer">
             <div class="my_self">
@@ -173,6 +239,42 @@
 
         
         <script>
+const faqItems = document.querySelectorAll(".faq_item");
+
+faqItems.forEach(function(item) {
+
+    const question = item.querySelector(".question_bar");
+
+    question.addEventListener("click", function() {
+
+        const isOpen = item.classList.contains("active");
+
+        // Close all questions
+        faqItems.forEach(function(faq) {
+            faq.classList.remove("active");
+        });
+
+        // Open clicked question
+        if (!isOpen) {
+
+            item.classList.add("active");
+
+            // Smooth scroll to answer
+            setTimeout(function() {
+
+                item.querySelector(".faq_answer").scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+            }, 300);
+        }
+
+    });
+
+});
+
+
     
         let bar = document.querySelector(".bar");
 let phoneLinks = document.querySelector(".phone_links");
