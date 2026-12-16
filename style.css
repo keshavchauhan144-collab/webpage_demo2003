@@ -299,15 +299,24 @@
     width: 80%;
     /* height: 2px; */
     position: relative;
-    margin-top:300px;
+    /* margin-top:100px; */
 
 }
+
+
 
 
 
       
 
 @media (max-width: 500px) {
+
+    .nav_main_menu{
+    position: relative;
+    /* display: flex; */
+    /* bottom: 70%; */
+    top: 30%;
+}
 
      .menu_line{
         /* margin-top: 80px; */

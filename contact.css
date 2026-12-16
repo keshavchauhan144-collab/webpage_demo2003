@@ -850,6 +850,10 @@
             align-items: center;
         } */
 
+        .question{
+            margin-top: 50px;
+        }
+
         .question_bar h2{
             font-size: 20px;
             margin-left: 25px;
