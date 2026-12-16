@@ -8,6 +8,14 @@
         animation: navleft 2s ease forwards;
       }
 
+
+      .contact_info{
+          display: block;
+          text-decoration: none;
+          color: inherit;
+          cursor: pointer;
+      }
+
       @keyframes navleft {
         0% {
             opacity: 0;
