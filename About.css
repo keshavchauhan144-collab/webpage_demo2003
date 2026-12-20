@@ -183,11 +183,10 @@
 
         /* Mobile Menu */
 
-
-      .menu_cross{
+.menu_cross{
         display: flex;
         /* justify-content:space-around; */
-        /* gap: 100px; */
+        /* gap: 30px; */
       }
 
       .cross i{
@@ -196,7 +195,7 @@
       }
 
       .cross{
-        margin-top: 30px;
+        /* margin-top: 30px; */
         width: 50px;
         height: 50px;
         background-color: #000000;
@@ -206,7 +205,7 @@
 
       
 .phone_links {
-    display: none !important;
+    display: none;
     list-style: none;
     background-color : #000000;
     /* z-index:9999; */
@@ -230,7 +229,7 @@
 
 .menu{
  font-weight: bolder; 
- margin-top:40px;
+ margin-top:   auto;
 
 }
 
@@ -264,24 +263,32 @@
 }
 
 .menu_icons {
-    margin-top: 150px;
-   margin-left: -10px;
+    position: relative;
+    /* bottom: 100px; */
+   
+    display: flex;
+    margin-right:-20px;
+    margin-top: 10px;
 }
 
 .menu_connect{
-    margin-bottom: 20px;
+    /* position: relative; */
+   
+    display: flex;
     font-size: 18px;
-    color: grey;
+    margin-top: 10px;
 }
 
 .menu_line{
     border: 1px solid gray;
     width: 80%;
     /* height: 2px; */
-    margin-bottom: 20px;
+    position: relative;
+    /* margin-top:100px; */
+
 }
 
-.insta{
+ .insta{
             border: 2px solid rgba(15, 14, 14, 0.647);
 
             border-radius: 50%;
@@ -372,6 +379,8 @@
             color: white;
         }
 
+
+     
 
 
 @media (max-width: 768px) {
