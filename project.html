@@ -47,31 +47,53 @@
       </div>
     </nav>
 <!-- navbar end -->
+<div class="tic-card">
+
+    <img src="https://play-lh.googleusercontent.com/7-Fc-KeLDyyrUtGbg-cXsIBkLWTH6FxtDrEKjwtYgWfSPr7eKmNU9Mvjzb5I_rVuY_ec3sb1gwTxmqkEEOtO5g" alt="Tic Tac Toe Game">
+
+    <div class="tic-content">
+
+        <h2>Tic Tac Toe Game</h2>
+
+        <p>
+            A fun two-player Tic Tac Toe game
+            built using HTML, CSS and JavaScript.
+            Features winner detection and game reset.
+        </p>
+
+        <div class="tic-skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JAVASCRIPT</span>
+        </div>
+
+        <a href="https://keshavchauhan144-collab.github.io/tic-tac-to-game/" target="_blank">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Live Demo
+        </a>
+
+    </div>
+</div>
+
 
 
         <script>
-    
-        let bar = document.querySelector(".bar");
-let phoneLinks = document.querySelector(".phone_links");
-
-bar.addEventListener("click", function() {
-    phoneLinks.classList.toggle("active");
-});
-
-
-
-let cross = document.getElementById("cross");
-let phone_links = document.getElementById("phone_links");
-let Bar = document.querySelector(".bar");
-
-cross.addEventListener("click", function(){
-    phone_links.style.display = "none";
-});
-
-Bar.addEventListener("click", function(){
-    phoneLinks.style.display = "block";
-}
-);
-    </script>
+         let bar = document.querySelector(".bar");
+         let phoneLinks = document.querySelector(".phone_links");
+         bar.addEventListener("click", function() {
+            phoneLinks.classList.toggle("active");
+        });
+        
+        let cross = document.getElementById("cross");
+        let phone_links = document.getElementById("phone_links");
+        let Bar = document.querySelector(".bar");
+        cross.addEventListener("click", function(){
+            phone_links.style.display = "none";
+        });
+        Bar.addEventListener("click", function(){
+            phoneLinks.style.display = "block";
+        }
+    );
+</script>
 </body>
 </html>

@@ -585,5 +585,69 @@
         }
 
 
+        .tic-card {
+        margin-left: 100px;
+    margin-top: 30px;
+    width: 350px;
+    background: #3A171A ;
+    border: 1px solid #8B1E25;
+    border-radius: 15px;
+    overflow: hidden;
+    color: white;
+    transition: 0.3s;
+}
+
+.tic-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #8B1E25;
+}
+
+.tic-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.tic-content {
+    padding: 20px;
+}
+
+.tic-content h2 {
+    color:white;
+    margin-bottom: 12px;
+}
+
+.tic-content p {
+    line-height: 1.6;
+}
+
+.tic-skills {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.tic-skills span {
+    background: #8B1E25;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.tic-content a {
+    display: inline-block;
+    background: #8B1E25;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+        
+        
+        
+    
+
+
 
         
