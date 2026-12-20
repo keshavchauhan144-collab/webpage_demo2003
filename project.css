@@ -394,6 +394,25 @@
 
 @media (max-width: 500px) {
 
+
+     .tic-card {
+    margin-left: 30px !important;
+    margin-top: 30px;
+    width: 250px !important;
+    background: #3A171A ;
+    border: 1px solid #8B1E25;
+    border-radius: 15px;
+    overflow: hidden;
+    color: white;
+    transition: 0.3s;
+}
+
+.tic-card img {
+    width: 100% !important;
+    height: 150px !important;
+    object-fit: contain;
+}
+
      .menu_line{
         /* margin-top: 80px; */
         position: relative;
