@@ -227,27 +227,27 @@
         
         <script>
     
-        let bar = document.querySelector(".bar");
-let phoneLinks = document.querySelector(".phone_links");
+        const bar = document.querySelector(".bar");
+const phoneLinks = document.querySelector(".phone_links");
+const cross = document.getElementById("cross");
 
-bar.addEventListener("click", function() {
-    phoneLinks.classList.toggle("active");
-});
+if (bar && phoneLinks) {
 
+    bar.addEventListener("click", function () {
+        phoneLinks.classList.toggle("active");
+        phoneLinks.style.display = "block";
+    });
 
-
-let cross = document.getElementById("cross");
-let phone_links = document.getElementById("phone_links");
-let Bar = document.querySelector(".bar");
-
-cross.addEventListener("click", function(){
-    phone_links.style.display = "none";
-});
-
-Bar.addEventListener("click", function(){
-    phoneLinks.style.display = "block";
 }
-);
+
+if (cross && phoneLinks) {http://127.0.0.1:3000/portfolio.html/About.html?vscode-livepreview=true
+
+    cross.addEventListener("click", function () {
+        phoneLinks.classList.remove("active");
+        phoneLinks.style.display = "none";
+    });
+
+}
     </script>
       </body>
 </html>

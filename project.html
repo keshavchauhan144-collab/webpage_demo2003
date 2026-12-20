@@ -78,22 +78,27 @@
 
 
         <script>
-         let bar = document.querySelector(".bar");
-         let phoneLinks = document.querySelector(".phone_links");
-         bar.addEventListener("click", function() {
-            phoneLinks.classList.toggle("active");
-        });
-        
-        let cross = document.getElementById("cross");
-        let phone_links = document.getElementById("phone_links");
-        let Bar = document.querySelector(".bar");
-        cross.addEventListener("click", function(){
-            phone_links.style.display = "none";
-        });
-        Bar.addEventListener("click", function(){
-            phoneLinks.style.display = "block";
-        }
-    );
+        const bar = document.querySelector(".bar");
+const phoneLinks = document.querySelector(".phone_links");
+const cross = document.getElementById("cross");
+
+if (bar && phoneLinks) {
+
+    bar.addEventListener("click", function () {
+        phoneLinks.classList.toggle("active");
+        phoneLinks.style.display = "block";
+    });
+
+}
+
+if (cross && phoneLinks) {
+
+    cross.addEventListener("click", function () {
+        phoneLinks.classList.remove("active");
+        phoneLinks.style.display = "none";
+    });
+
+}
 </script>
 </body>
 </html>
